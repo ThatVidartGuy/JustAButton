@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ButtonScript : MonoBehaviour
 {
@@ -33,6 +34,6 @@ public class ButtonScript : MonoBehaviour
     }
     void Quit()
     {
-        Application.Quit();
+        SceneManager.LoadScene("Colores");
     }
 }

@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\thatv\\onedrive\\documents\\juegos unity\\terminados\\button\\just a button\\justabutton\\assets\\colores\\buttonsimon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\colores\\buttonsimon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\thatv\\onedrive\\documents\\juegos unity\\terminados\\button\\just a button\\justabutton\\assets\\decoration\\partes\\platoscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\decoration\\partes\\platoscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\thatv\\onedrive\\documents\\juegos unity\\terminados\\button\\just a button\\justabutton\\assets\\boton\\explosionscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\boton\\explosionscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\thatv\\onedrive\\documents\\juegos unity\\terminados\\button\\just a button\\justabutton\\assets\\colores\\simonsays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\colores\\simonsays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\thatv\\onedrive\\documents\\juegos unity\\terminados\\button\\just a button\\justabutton\\assets\\boton\\buttonscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\boton\\buttonscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlatoScript.cs",
+              "DocumentMoniker": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Decoration\\Partes\\PlatoScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Decoration\\Partes\\PlatoScript.cs",
+              "ToolTip": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Decoration\\Partes\\PlatoScript.cs",
+              "RelativeToolTip": "Assets\\Decoration\\Partes\\PlatoScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T03:49:05.366Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "explosionScript.cs",
+              "DocumentMoniker": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Boton\\explosionScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Boton\\explosionScript.cs",
+              "ToolTip": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Boton\\explosionScript.cs",
+              "RelativeToolTip": "Assets\\Boton\\explosionScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T03:12:08.252Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ButtonSimon.cs",
+              "DocumentMoniker": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Colores\\ButtonSimon.cs",
+              "RelativeDocumentMoniker": "Assets\\Colores\\ButtonSimon.cs",
+              "ToolTip": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Colores\\ButtonSimon.cs",
+              "RelativeToolTip": "Assets\\Colores\\ButtonSimon.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA3wCIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T02:33:46.64Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimonSays.cs",
+              "DocumentMoniker": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Colores\\SimonSays.cs",
+              "RelativeDocumentMoniker": "Assets\\Colores\\SimonSays.cs",
+              "ToolTip": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Colores\\SimonSays.cs",
+              "RelativeToolTip": "Assets\\Colores\\SimonSays.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:57:48.724Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ButtonScript.cs",
+              "DocumentMoniker": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Boton\\ButtonScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Boton\\ButtonScript.cs",
+              "ToolTip": "C:\\Users\\thatv\\OneDrive\\Documents\\Juegos Unity\\Terminados\\Button\\Just a button\\JustAButton\\Assets\\Boton\\ButtonScript.cs",
+              "RelativeToolTip": "Assets\\Boton\\ButtonScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T02:40:37.53Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
